@@ -72,6 +72,8 @@ python scraper.py -q "Cafe Surabaya" -n 15 -o output/cafe.csv --show-browser
 
 ## Contoh Hasil Output
 
+![Preview Terminal](assets/preview.webp)
+
 Berikut contoh tampilan data hasil scraping yang tersimpan (sebagian data disamarkan):
 
 | name | category | rating | reviews | phone | website | email | address |
