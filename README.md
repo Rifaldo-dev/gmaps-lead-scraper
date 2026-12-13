@@ -68,3 +68,15 @@ python scraper.py -q "Cafe Surabaya" -n 15 -o output/cafe.csv --show-browser
 - Secara default, hasil scraping akan disimpan di folder `output/leads.xlsx` (folder `output/` akan dibuat otomatis).
 - Anda dapat mengganti nama, lokasi, maupun format file (`.xlsx` atau `.csv`) menggunakan parameter `-o` / `--output`.
 
+---
+
+## Contoh Hasil Output
+
+Berikut contoh tampilan data hasil scraping yang tersimpan (sebagian data disamarkan):
+
+| name | category | rating | reviews | phone | website | email | address |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| TANAM Gigi Pakubuwono | Klinik Gigi | 4,6 | 128 | 0852-1007-XXXX | https://tanam\*\*\*.com | info@tanam\*\*\*.com | Jl. Pakubuwono VI No. XX, Jakarta Selatan |
+| Shan Dental Care Condet | Dokter Gigi | 5,0 | 84 | 0819-3231-XXXX | https://shandental\*\*\*.id | cs@shandental\*\*\*.id | Jl. Raya Condet No. XX, Jakarta Timur |
+| FDC Dental Clinic Fatmawati | Klinik Gigi | 4,9 | 310 | 0811-1220-XXXX | https://fdcdental\*\*\*.co.id | hello@fdcdental\*\*\*.co.id | Jl. RS. Fatmawati Raya No. XX, Jakarta Selatan |
+
