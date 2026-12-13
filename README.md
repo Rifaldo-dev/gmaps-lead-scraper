@@ -74,3 +74,9 @@ python scraper.py -q "Cafe Surabaya" -n 15 -o output/cafe.csv --show-browser
 
 ![Preview Terminal](assets/preview.webp)
 
+---
+
+## Lisensi
+
+Project ini dilisensikan di bawah [MIT License](LICENSE).
+
